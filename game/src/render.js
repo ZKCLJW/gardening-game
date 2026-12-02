@@ -388,9 +388,9 @@ function drawSeasonOverlay(ctx, garden) {
   fillRRect(ctx, 320, 180, 640, 320, 22, CREAM);
   const won = garden.earned >= GOAL_COINS;
   text(ctx, won ? 'A BOUNTIFUL SEASON!' : 'SPRING RESTS', 640, 232, { size: 34, bold: true, align: 'center', color: '#3c7a34' });
-  const rating = garden.earned >= 500 ? 'Bloom Master' : garden.earned >= GOAL_COINS ? 'True Gardener' : garden.earned >= 150 ? 'Keen Sprout' : 'Sleepy Seedling';
+  const rating = garden.earned >= 1500 ? 'Bloom Master' : garden.earned >= GOAL_COINS ? 'True Gardener' : garden.earned >= 150 ? 'Keen Sprout' : 'Sleepy Seedling';
   for (let i = 0; i < 3; i += 1) {
-    const lit = garden.earned >= [150, GOAL_COINS, 500][i];
+    const lit = garden.earned >= [150, GOAL_COINS, 1500][i];
     drawStar(ctx, 590 + i * 50, 276, 17, lit ? '#ffd94d' : '#ddd2b8');
   }
   text(ctx, `Rank: ${rating}`, 640, 322, { size: 20, bold: true, align: 'center' });
