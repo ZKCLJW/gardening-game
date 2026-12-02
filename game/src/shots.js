@@ -66,6 +66,11 @@ export function stageShot(name, garden) {
     plantAt(garden, 8, 'mooncarrot', 0.5, 82);
     plantAt(garden, 10, 'dewmellon', 6, 77);
     plantAt(garden, 12, 'ambermaize', 1.4, 86);
+    plantAt(garden, 4, 'dewmellon', 4.6, 83);
+    plantAt(garden, 9, 'quickpea', 0.9, 90);
+    plantAt(garden, 11, 'solato', 1.8, 87);
+    plantAt(garden, 13, 'mooncarrot', 2.6, 80);
+    plantAt(garden, 14, 'ambermaize', 3.2, 84);
     garden.seeds = { quickpea: 2, solato: 1, mooncarrot: 3, ambermaize: 1, dewmellon: 1 };
     garden.basket = { quickpea: 4, solato: 2, mooncarrot: 0, ambermaize: 0, dewmellon: 0 };
     garden.say('Rain today — but aphids on the Solatos! Mist them away (tool 3).');
@@ -93,6 +98,7 @@ export function stageShot(name, garden) {
     plantAt(garden, 10, 'ambermaize', 2.2, 61);
     plantAt(garden, 11, 'solato', 3, 69);
     plantAt(garden, 13, 'quickpea', 0.6, 84);
+    plantAt(garden, 12, 'solato', 2.4, 66);
     garden.seeds = { quickpea: 3, solato: 2, mooncarrot: 1, ambermaize: 2, dewmellon: 0 };
     garden.basket = { quickpea: 6, solato: 4, mooncarrot: 2, ambermaize: 0, dewmellon: 1 };
     garden.say('Harvest morning! Quickpea is today’s market favourite — fill the basket!');
@@ -109,6 +115,13 @@ export function stageShot(name, garden) {
     plantAt(garden, 3, 'ambermaize', 5, 55);
     plantAt(garden, 7, 'dewmellon', 6, 70);
     plantAt(garden, 8, 'mooncarrot', 4, 66);
+    plantAt(garden, 0, 'quickpea', 2, 66);
+    plantAt(garden, 2, 'mooncarrot', 4, 62);
+    plantAt(garden, 5, 'solato', 1.8, 58);
+    plantAt(garden, 10, 'dewmellon', 6, 72);
+    plantAt(garden, 12, 'ambermaize', 5, 64);
+    plantAt(garden, 13, 'quickpea', 1.2, 69);
+    garden.say('The season is complete — see how your garden did!');
     return { screen: SCREEN_OVER, mouse: { x: -100, y: -100, inside: false } };
   }
   // Default scene 'garden' — the cover. Day 6, mid-morning: beds at every stage from
@@ -137,6 +150,6 @@ export function stageShot(name, garden) {
   garden.seeds = { quickpea: 2, solato: 3, mooncarrot: 2, ambermaize: 1, dewmellon: 1 };
   garden.basket = { quickpea: 4, solato: 2, mooncarrot: 0, ambermaize: 0, dewmellon: 0 };
   garden.say('The Amber Maize is thirsty — the watering can is already in your hand.');
-  const mouse = handOver(5, 18, 40);
+  const mouse = handOver(5, 42, 48);
   return { screen: SCREEN_PLAY, mouse, waterFx: { t0: -0.25 } };
 }
